@@ -1,0 +1,88 @@
+{
+  "titulo": "A Biblioteca à Meia-Noite",
+  "inicio": "porta",
+  "personagens": [
+    "Lia",
+    "Guardião",
+    "Narração"
+  ],
+  "fundos": [
+    "cidade",
+    "quarto",
+    "floresta"
+  ],
+  "cenas": [
+    {
+      "id": "porta",
+      "titulo": "A porta que não existia ontem",
+      "fundo": "cidade",
+      "falas": [
+        {
+          "personagem": "Narração",
+          "texto": "À meia-noite, entre a padaria e o ponto de ônibus, aparece uma porta de carvalho."
+        },
+        {
+          "personagem": "Lia",
+          "texto": "Eu passo aqui todo dia. Todo. Dia."
+        }
+      ],
+      "escolhas": [
+        {
+          "texto": "Bater na porta",
+          "para": "salao"
+        },
+        {
+          "texto": "Fotografar e ir embora",
+          "para": "final-foto"
+        }
+      ]
+    },
+    {
+      "id": "salao",
+      "titulo": "O salão das lombadas",
+      "fundo": "quarto",
+      "falas": [
+        {
+          "personagem": "Guardião",
+          "texto": "Cada livro aqui guarda uma noite que alguém viveu. Escolha uma para reler."
+        },
+        {
+          "personagem": "Lia",
+          "texto": "E se eu escolher a minha?"
+        }
+      ],
+      "escolhas": [
+        {
+          "texto": "Reler a própria noite",
+          "para": "final-noite"
+        }
+      ]
+    },
+    {
+      "id": "final-foto",
+      "titulo": "Final — A foto borrada",
+      "fundo": "cidade",
+      "falas": [
+        {
+          "personagem": "Narração",
+          "texto": "A foto saiu borrada, mas nela dá para ler a placa: volte amanhã."
+        }
+      ],
+      "escolhas": [],
+      "final": true
+    },
+    {
+      "id": "final-noite",
+      "titulo": "Final — A noite relida",
+      "fundo": "floresta",
+      "falas": [
+        {
+          "personagem": "Lia",
+          "texto": "Desta vez, eu fico até o fim da página."
+        }
+      ],
+      "escolhas": [],
+      "final": true
+    }
+  ]
+}
